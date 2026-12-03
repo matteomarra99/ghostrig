@@ -1,23 +1,45 @@
 ﻿# 🎮 ghostrig
 
-## ⚡ Quick Start (Windows — 1-Click Launch)
+## ⚡ Quick Start (Step-by-Step Guide for Beginners)
 
-1. Click the green **`<> Code`** button above and select **Download ZIP**, then extract the archive.
-2. Ensure **[Python 3.10+](https://www.python.org/downloads/)** is installed on your PC *(check **"Add Python to PATH"** during installation)*.
-3. Double-click **`Avvia_Ghostrig.bat`**.
-   * On the first run, it automatically creates an isolated environment and installs dependencies.
-   * On every subsequent launch, it opens the hardware and bottleneck report immediately.
+No coding or terminal experience is required. Follow these steps to download and run **ghostrig** on your Windows PC:
 
-[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![Cross-Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-blueviolet.svg)](#)
-
-**Deep local PC hardware scanner, gaming bottleneck detector, and component-by-component upgrade advisor.**
-
-Thinking about upgrading your gaming rig but unsure whether to replace your GPU, drop in an X3D CPU on your current motherboard, or fix a hidden RAM speed bottleneck first? `ghostrig` interrogates your exact hardware telemetry locally and generates a prioritized, socket-aware upgrade roadmap tailored to your target resolution (`1080p`, `1440p`, `4K`, or `competitive` high-FPS)—**100% offline, zero telemetry.**
+### Step 1: Install Python (One-Time Setup)
+**ghostrig** runs on Python. If you already have Python installed, skip to **Step 2**.
+1. Go to **[python.org/downloads](https://www.python.org/downloads/)** and click the yellow **Download Python** button.
+2. Open the downloaded installer.
+3. **IMPORTANT:** Before clicking *Install Now*, check the box at the bottom that says **"Add python.exe to PATH"**.
+4. Click **Install Now** and wait for the setup to finish.
 
 ---
 
+### Step 2: Download ghostrig from GitHub
+1. Scroll to the top of this page, click the green **`<> Code`** button, and select **Download ZIP**.
+2. Open your **Downloads** folder and find `ghostrig-main.zip`.
+3. **Prevent the Windows security warning:** Right-click `ghostrig-main.zip` → click **Properties** → check the **Unblock** box at the bottom → click **OK**.
+4. Right-click `ghostrig-main.zip` again → click **Extract All...** → click **Extract**.
+
+---
+
+### Step 3: Launch the Program
+1. Open the extracted **`ghostrig-main`** folder.
+2. Double-click **`Avvia_Ghostrig.bat`**.
+   * *Note:* If Windows still shows a blue *"Windows protected your PC"* popup, click **More info** → **Run anyway** (this appears only because free open-source scripts do not carry a paid commercial certificate).
+3. **First launch only:** A terminal window will open and automatically set up everything needed (takes about 10–15 seconds). Wait until the menu appears.
+4. Press a number key on your keyboard to analyze your PC:
+   * **`1`** — **1080p** (Full HD Gaming)
+   * **`2`** — **1440p** (QHD Gaming — Default)
+   * **`3`** — **4K** (2160p Ultra / GPU-Heavy)
+   * **`4`** — **Competitive** (High FPS / eSports)
+
+---
+
+### Alternative: Command-Line Install (For Advanced Users)
+If you already use Python and Git from the terminal, install and run **ghostrig** directly with:
+```powershell
+pip install git+[https://github.com/matteomarra99/ghostrig.git](https://github.com/matteomarra99/ghostrig.git)
+ghostrig --target-res 1440p
+```
 ## ✨ Key Features
 
 - **Deep Native Hardware Telemetry:** Queries Windows CIM + 64-bit Registry/NVML (bypassing the classic 4 GB WMI VRAM cap), Linux `sysfs`/`lspci`/`lsblk`, and macOS `system_profiler` to identify exact CPU models, GPU VRAM, individual RAM sticks, motherboard chipset, BIOS version, NVMe/SATA drives, and monitor refresh rate.
@@ -73,4 +95,5 @@ ghostrig --json > my_rig_audit.json
 ## 📄 License
 
 MIT
+
 
