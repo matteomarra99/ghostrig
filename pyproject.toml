@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ghostrig"
+version = "0.1.0"
+description = "Deep PC hardware telemetry scanner, gaming bottleneck detector, and component-by-component upgrade advisor."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "matteomarra99" }]
+keywords = ["pc-hardware", "gaming", "benchmark", "bottleneck", "hardware-monitor", "cli", "python", "upgrade-advisor"]
+dependencies = [
+    "rich>=13.7.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/matteomarra99/ghostrig"
+Repository = "https://github.com/matteomarra99/ghostrig"
+
+[project.scripts]
+ghostrig = "ghostrig.cli:main"
