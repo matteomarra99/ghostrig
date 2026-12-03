@@ -1,4 +1,12 @@
-# 🎮 ghostrig
+﻿# 🎮 ghostrig
+
+## ⚡ Quick Start (Windows — 1-Click Launch)
+
+1. Click the green **`<> Code`** button above and select **Download ZIP**, then extract the archive.
+2. Ensure **[Python 3.10+](https://www.python.org/downloads/)** is installed on your PC *(check **"Add Python to PATH"** during installation)*.
+3. Double-click **`Avvia_Ghostrig.bat`**.
+   * On the first run, it automatically creates an isolated environment and installs dependencies.
+   * On every subsequent launch, it opens the hardware and bottleneck report immediately.
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
@@ -65,3 +73,4 @@ ghostrig --json > my_rig_audit.json
 ## 📄 License
 
 MIT
+
