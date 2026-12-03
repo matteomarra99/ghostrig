@@ -43,7 +43,7 @@ If you prefer running **ghostrig** directly from the Windows terminal without do
 2. **Open PowerShell:** Press **`Win + X`** on your keyboard and click **Terminal** or **PowerShell**.
 3. **Install ghostrig directly from GitHub** (copy and paste this exact command, then press **Enter**):
    ```powershell
-   pip install git+[https://github.com/matteomarra99/ghostrig.git](https://github.com/matteomarra99/ghostrig.git)
+   pip install git+https://github.com/matteomarra99/ghostrig.git
    ```
 4. **Run the hardware & bottleneck scan** using `python -m ghostrig.cli`:
    * **Default profile (1440p):**
