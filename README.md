@@ -2,6 +2,11 @@
 
 [Versione in italiano](README.it.md)
 
+Preview the gaming score, bottleneck, and hardware table from the built-in sample rig.
+
+![Ghostrig demo showing a gaming score of 58 out of 100, a GPU bottleneck, and a table of detected hardware](docs/demo-preview.png)
+
+
 ## ⚡ Quick Start (Beginner-Friendly Guide)
 
 No prior experience with GitHub or the Windows terminal is required. Choose **Method A** (1-click graphical launcher) or **Method B** (copy-paste terminal commands).
